@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OUATTARA ISSOUF — Portfolio</title>
+  <meta name="description" content="Portfolio de OUATTARA ISSOUF : projets, optimisation, no-code, et outils pratiques." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style1.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a href="#" class="logo">OUATTARA ISSOUF</a>
+      <nav class="menu" id="menu">
+        <a href="#about">À propos</a>
+        <a href="#projects">Projets</a>
+        <a href="#contact">Contact</a>
+        <button class="theme-toggle" id="themeToggle" aria-label="Basculer le thème">🌙</button>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu">☰</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1>Bonjour, je suis <span>OUATTARA ISSOUF</span></h1>
+        <p>Je transforme les idées en solutions concrètes—no-code, optimisation, et outils qui simplifient la vie.</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn primary">Voir mes projets</a>
+          <a href="#contact" class="btn">Me contacter</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <!-- Remplace par ta photo -->
+        <img src="tof.4.jpg" alt="Portrait de OUATTARA ISSOUF">
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container">
+      <h2>À propos</h2>
+      <div class="about-grid">
+        <div>
+          <p>
+            Pragmatique et orienté résultats, j’aime relier la théorie à la pratique—de la recherche opérationnelle
+            aux applications no-code pour des besoins communautaires et organisationnels.
+          </p>
+          <ul class="tags">
+            <li>No-code (Glide)</li>
+            <li>Optimisation (Simplex)</li>
+            <li>Productivité</li>
+            <li>Automatisation</li>
+          </ul>
+        </div>
+        <div class="about-card">
+          <h3>Ce que je fais</h3>
+          <ul>
+            <li>Conception d’apps no-code pour la collecte et l’analyse de données.</li>
+            <li>Modélisation et optimisation de processus (simplex, flux, affectation).</li>
+            <li>Guides pratiques et outils pour gagner du temps au quotidien.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section alt">
+    <div class="container">
+      <h2>Projets</h2>
+      <div class="projects-grid">
+        <!-- Projet 1 -->
+        <article class="project-card">
+          <img src="tof.3.jpg" alt="App de comptage de visiteurs">
+          <div class="project-content">
+            <h3>App de comptage des visiteurs (Glide)</h3>
+            <p>Application no-code pour enregistrer les visites d’une bibliothèque et générer des statistiques mensuelles.</p>
+            <div class="project-meta">
+              <span class="badge">No-code</span>
+              <span class="badge">Analytics</span>
+            </div>
+            <a href="#" class="link">Voir la démo</a>
+          </div>
+        </article>
+        <!-- Projet 2 -->
+        <article class="project-card">
+          <img src="tof.2.jpg" alt="Optimisation Simplex">
+          <div class="project-content">
+            <h3>Optimisation de production (Simplex)</h3>
+            <p>Modèle linéaire pour maximiser la marge sous contraintes de ressources, avec visualisations et pas-à-pas.</p>
+            <div class="project-meta">
+              <span class="badge">OR</span>
+              <span class="badge">Simplex</span>
+            </div>
+            <a href="#" class="link">Étude de cas</a>
+          </div>
+        </article>
+        <!-- Projet 3 -->
+        <article class="project-card">
+          <img src="tof1.jpg" alt="Automatisation">
+          <div class="project-content">
+            <h3>Automatisation de rapports</h3>
+            <p>Pipeline simple pour agréger des données et produire des rapports PDF hebdomadaires.</p>
+            <div class="project-meta">
+              <span class="badge">Automation</span>
+              <span class="badge">Productivité</span>
+            </div>
+            <a href="#" class="link">Détails</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="container">
+      <h2>Contact</h2>
+      <p>Tu as un projet en tête ou une idée à tester ? Parlons-en.</p>
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="name">Nom</label>
+            <input type="text" id="name" name="name" placeholder="Votre nom" required />
+            <small class="error" data-error-for="name"></small>
+          </div>
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="vous@exemple.com" required />
+            <small class="error" data-error-for="email"></small>
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Décrivez votre besoin..." required></textarea>
+          <small class="error" data-error-for="message"></small>
+        </div>
+        <button type="submit" class="btn primary">Envoyer</button>
+        <p class="form-status" id="formStatus" aria-live="polite"></p>
+      </form>
+      <a href="https://wa.me/22660448190" target="_blank">Me contacter sur WhatsApp</a><br><br><br>
+      <a href="index.html"><button><strong>voir mon deuxième profil</strong></button> </a>
+      <br><br>
+      <a href="Mon cv.docx">voir mon CV</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> OUATTARA ISSOUF — Tous droits réservés.</p>
+      <div class="socials">
+        <!-- Remplace par tes liens -->
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="Email">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
